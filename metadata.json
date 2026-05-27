@@ -1,0 +1,6 @@
+{
+  "name": "Free Fire Tournaments",
+  "description": "A professional host and tracker app for Free Fire gaming tournaments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
